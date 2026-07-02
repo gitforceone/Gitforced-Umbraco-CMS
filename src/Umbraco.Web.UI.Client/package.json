@@ -230,7 +230,7 @@
 		"element-internals-polyfill": "^3.0.2"
 	},
 	"devDependencies": {
-		"@babel/core": "^7.29.0",
+		"@babel/core": "^8.0.1",
 		"@eslint/js": "^10.0.1",
 		"@open-wc/testing": "^4.0.0",
 		"@playwright/test": "^1.59.1",
@@ -261,7 +261,7 @@
 		"madge": "^8.0.0",
 		"msw": "^2.13.3",
 		"playwright-msw": "^3.0.1",
-		"postcss": "^8.5.9",
+		"postcss": "^8.5.16",
 		"postcss-cli": "^11.0.1",
 		"prettier": "3.8.2",
 		"remark-gfm": "^4.0.1",
@@ -273,7 +273,7 @@
 		"typescript": "5.9.3",
 		"typescript-eslint": "^8.45.0",
 		"typescript-json-schema": "^0.65.1",
-		"vite": "^7.3.2",
+		"vite": "^8.1.2",
 		"vite-plugin-static-copy": "^3.2.0",
 		"vite-tsconfig-paths": "^6.1.1",
 		"web-component-analyzer": "^2.0.0"
